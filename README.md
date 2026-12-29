@@ -6,6 +6,19 @@ Esta aplicação implementa a camada BFF (Backend for Frontend) do sistema de ge
 
 Utiliza Spring Cloud OpenFeign para realizar a comunicação entre aplicações, contribuindo para a integração dos serviços e para a organização da arquitetura backend.
 
+```mermaid
+flowchart TD
+    A[Cliente / Frontend] --> B[BFF]
+
+    B --> C[API de Usuários]
+    B --> D[API de Agendamento de Tarefas]
+    B --> E[API de Notificações]
+
+    C --> F[(PostgreSQL)]
+    D --> G[(MongoDB)]
+    E --> H[Envio de E-mails]
+```
+
 ## Tecnologias Utilizadas
 
 - Java
